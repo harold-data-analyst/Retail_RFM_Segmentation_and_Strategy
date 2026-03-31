@@ -88,5 +88,5 @@
 </p>  
 
 ---
-**Author:** Harold (Data Analyst | Application Engineer)  
-**Contact:** [Your Email/LinkedIn/Blog Link]
+**Author:** Moon Sungmin (Data Analyst | Application Engineer)  
+**Contact:** [harold.nwrk@gmail.com](mailto:harold.nwrk@gmail.com)

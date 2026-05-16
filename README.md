@@ -57,14 +57,14 @@
    
 
 ### 3. 🏗 Analytical Pipeline 
-분석의 신뢰뢰도와 재현성 확보를 위해 전 과정을 모듈화된 파이프라인으로 구축 하였습니다. 
+분석의 신뢰도와 재현성 확보를 위해 전 과정을 모듈화된 파이프라인으로 구축 하였습니다. 
 
 #### Step 1: Data Integrity & Cleaning (Data Yield: 72.86%)  
  - **Noise Removal:** 비정상 거래(단가 0 이하), 비판매 상품코드(POST, BANK CHARGE 등), 고객 식별자 누락데이터 및 중복 거래 기록을 필터링하여 데이터의 '수율(Yield)' 관리.  
  - **Outlier Handling:** 통계적 왜곡을 방지하기 위해 극단적 이상치(Quantity 10,000개 이상) 제거.  
 #### Step 2: EDA  
  - **Pareto Analysis:** 고객별 매출 편중 구조(80/20 구조)를 식별하여 고객 세분화 및 타겟 마케팅 타당성 검증.
- - **Time-series Trend:** 월별/요일일/시간대별 매출 추이 분석을 통해 시즌/시간대별 마케팅 운영 리소스 최적화 근거 확보.
+ - **Time-series Trend:** 월별/요일별/시간대별 매출 추이 분석을 통해 시즌/시간대별 마케팅 운영 리소스 최적화 근거 확보.
  - **Product Analysis:** 매출 및 수량 기준 Top20 상품의 기여도를 분석하여, 고객별 구매 맥락 식별 및 타겟 마케팅 타당성 검증.  
 #### Step 3: RFM Feature Engineering
  - **Monetary:** 취소거래를 반영한 순매출(Net Revenue) 산출. 
@@ -112,7 +112,7 @@
 |Category|Details|
 |:--|:--|
 |**Role**|End-to-End Data Analysis (문제정의 $\rightarrow$ 지표 설계 및 분석 $\rightarrow$ 수익성 강화 전략 도출)|
-|**Tech**|SQL, DuckDB, Pandas, Numpy, Seaborn, Matplotlib|
+|**Tech**|SQL, DuckDB, Python(Pandas, Numpy, Seaborn, Matplotlib)|
 |**Business Impact**|재구매 패턴 및 매출 기여 구조를 분석하여, 고가치 코호트를 식별하고 수익성 강화 전략 도출|
 
 본 분석은 2010/12/1부터 2011/12/9까지의 online retail 거래 데이터를 기반으로 고객의 **재구매 유지율(Retention)** 과 **수익 기여도(LTV Proxy)** 를 분석하여 수익성 강화 전략을 도출하기 위해 수행 되었습니다. **SQL(DuckDB)** 을 활용하여 거래 데이터로 부터 코호트별 지표 산출 및 시각화를 통해 골든 코호트 및 리텐션 급락 구간을 식별하고, 마케팅 자원 배분 최적화 및 수익성 강화를 위한 전략을 제안합니다.  

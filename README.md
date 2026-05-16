@@ -208,5 +208,5 @@
 [[**🔝 Back to Table Of Contents**]](#table-of-contents)  
 
 ---
-**Author:** Moon Sungmin (Data Analyst | Application Engineer)  
+**Author:** Moon Sungmin  
 **Contact:** [harold.nwrk@gmail.com](mailto:harold.nwrk@gmail.com)
